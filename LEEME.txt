@@ -1,0 +1,32 @@
+CYBER ROOM - pasos
+
+SUBIR Y COMPILAR (todo en la nube)
+1. Extrae el ZIP.
+2. En github.com crea un repositorio nuevo: CyberRoom.
+3. "uploading an existing file": abre la carpeta CyberRoom, selecciona TODO lo que
+   tiene dentro (incluida la carpeta .github), arrastralo y pulsa Commit changes.
+4. Pestana Actions. Espera el check verde y descarga "CyberRoom-Windows".
+   Si Actions no muestra "Compilar Cyber Room", la carpeta .github no subio:
+   Add file > Create new file, nombre .github/workflows/build.yml, pega el
+   contenido de ese archivo y guarda.
+   Si sale una X roja, mandame una captura del error.
+
+INSTALAR
+- Copia la carpeta "Cyber Room.vst3" a C:\Program Files\Common Files\VST3\
+- En REAPER: re-scan y cargalo en Monitoring FX.
+- "Cyber Room Measure.exe" se abre aparte, con REAPER cerrado.
+  La primera vez Windows puede avisar: Mas informacion > Ejecutar de todas formas.
+
+MEDIR
+1. +48V, microfono vertical o apuntando entre los monitores, segun tu archivo de
+   calibracion (0 o 90 grados).
+2. Desactiva otras correcciones (Sonarworks incluido) mientras mides.
+3. Volumen bajo, PROBAR NIVEL, ajusta, deten el ruido y pulsa MEDIR PUNTO.
+4. Mide los 9 puntos, GUARDAR PERFIL y cargalo en el plugin.
+
+LIMITES DE ESTA VERSION
+- Corrige la respuesta en frecuencia de L y R. No corrige el retardo entre monitores.
+- Lee perfiles .cybercal y mediciones exportadas como texto (frecuencia, dB).
+  No lee listas de filtros de REW.
+- Realce maximo +6 dB, recorte maximo -12 dB.
+- Los modos Mixed y Linear anaden latencia; usa Zero Latency para grabar.
